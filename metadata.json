@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LuminaSlide",
+  "description": "AI-Based Real-Time Presentation Assistant that converts live speech into dynamic slides.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
